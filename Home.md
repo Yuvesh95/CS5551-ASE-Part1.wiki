@@ -43,7 +43,7 @@ MyGithub
  
 ->Brackets
  - Downloaded and installed Brackets with extensions 
-![](Ihttps://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/brackets.PNG)
+![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/brackets.PNG)
 
 
 ->Ionic CLI
