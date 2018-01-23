@@ -3,7 +3,7 @@ Name : Linga Sai Yuvesh Venketa Kotiala
 Class Id : 14
 Mail-id : lkbqc@mail.umkc.edu
 Professor : Yung Yung Lee
-MyGithub
+
 
 -> GitHub desktop and Gitshell 
  - GitHub login and a "newfile" is created and pushed through Github desktop with a content of "i am yuvesh"   
