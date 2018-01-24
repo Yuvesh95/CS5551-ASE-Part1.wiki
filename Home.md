@@ -17,6 +17,11 @@ Professor : Yung Yung Lee
 ![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/github%20burnout.PNG
 )
 
+ -GitHub cloning 
+![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/cloning.PNG)
+
+ -GitHub desktop 
+![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/git%20desktop.PNG)
 
 -> Git shell
  -Changing a directory and changing branch from master to branchB and also branchB to master
@@ -39,11 +44,11 @@ Professor : Yung Yung Lee
 
 ->Android studio
  - Installed JDK file first then installed a Android studio
-![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/android%20studio.png)
+![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/android%20stuiod.PNG)
  
 ->Brackets
  - Downloaded and installed Brackets with extensions 
-![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/brackets.PNG)
+![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/bracket.PNG)
 
 
 ->Ionic CLI
@@ -59,5 +64,6 @@ Professor : Yung Yung Lee
 ![](https://github.com/Yuvesh95/CS5551-ASE-Part1/blob/master/Lab%20Assignment%201/source/ionic.PNG )
 
 
- 
+ Wiki Link : https://github.com/Yuvesh95/CS5551-ASE-Part1/wiki
 
+ GitHub Link: https://github.com/Yuvesh95
